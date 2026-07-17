@@ -4,8 +4,8 @@ const dotenv = require("dotenv");
 dotenv.config({ path: "./config/.env" });
 const rateLimit = require("express-rate-limit");
 
-const requestLogger = require("./shared/middlewares/requestLogger");
-const errorHandler = require("./shared/middlewares/errorHandler");
+const requestLogger = require("./shared/shared/middlewares/requestLogger");
+const errorHandler = require("./shared/shared/middlewares/errorHandler");
 
 // GLOBAL MIDDLEWARES
 const app = express();
