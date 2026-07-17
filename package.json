@@ -1,0 +1,34 @@
+{
+  "name": "farmroute_backend",
+  "version": "1.0.0",
+  "description": "The Backend for the FarmRoute hackathon",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kizito67/FarmRoute_Backend.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "FarmRoute",
+    "Backend",
+    "TechyJaunt"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kizito67/FarmRoute_Backend/issues"
+  },
+  "homepage": "https://github.com/kizito67/FarmRoute_Backend#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.0"
+  }
+}
