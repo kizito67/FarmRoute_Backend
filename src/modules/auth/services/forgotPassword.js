@@ -1,7 +1,10 @@
 const User = require("../../user/models/User");
 const redisClient = require("../../../config/redis");
-const { sendOtp } = require("../utils/authOtp");
+const generateOTP = require("../utils/generateOtp");
+const sendOtp = require("../utils/authOtp");
 const ApiError = require("../../../utils/errorResponse");
+
+const OTP_TTL_SECONDS = 10 * 60;
 
 const forgotPassword = async ({ email }) => {
   const user = await User.findOne({ email });

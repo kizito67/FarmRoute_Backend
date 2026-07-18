@@ -1,4 +1,4 @@
-const { handleVoiceOtpWebhook } = require("./otpCallLog");
+const { handleVoiceOtpWebhook } = require("../services/otpCallLog");
 
 const voiceOtpWebhookController = async (req, res, next) => {
   try {

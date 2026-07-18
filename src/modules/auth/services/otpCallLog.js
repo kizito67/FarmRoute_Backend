@@ -1,5 +1,5 @@
 const OtpCallLog = require("../models/OtpCallLog");
-const { sendOtpEmail } = require("../utils/authOtp");
+const sendOtpEmail = require("../utils/resend");
 const redisClient = require("../../../config/redis");
 
 const FAILURE_STATUSES = ["BUSY", "FAILED", "NOANSWER", "UNAVAILABLE"];

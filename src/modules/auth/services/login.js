@@ -4,7 +4,7 @@ const redisClient = require("../../../config/redis");
 const {
   generateAccessToken,
   generateRefreshToken,
-} = require("../../utils/generateToken");
+} = require("../utils/generateToken");
 const ApiError = require("../../../utils/errorResponse");
 
 const loginUser = async ({ email, password }) => {
@@ -26,6 +26,7 @@ const loginUser = async ({ email, password }) => {
 
   return {
     accessToken,
+    refreshToken,
     user: { id: user._id, name: user.name, email: user.email, role: user.role },
   };
 };

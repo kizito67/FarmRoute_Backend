@@ -23,7 +23,7 @@ const sendOtp = async ({ email, phone, otp, preferredChannel = "email" }) => {
       return { channelUsed: preferredChannel === "voice" ? "email" : "voice" };
     } catch (fallbackError) {
       console.error("Fallback OTP channel also failed:", fallbackError.message);
-      throw new ApiError("Unable to send OTP via any channel");
+      throw new ApiError(503, "Unable to send OTP via email or voice call");
     }
   }
 };

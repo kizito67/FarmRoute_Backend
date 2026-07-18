@@ -1,5 +1,6 @@
 const User = require("../../user/models/User");
 const redisClient = require("../../../config/redis");
+const { generateResetToken } = require("../utils/generateToken");
 const ApiError = require("../../../utils/errorResponse");
 
 const verifyForgotPasswordOtp = async ({ email, token }) => {

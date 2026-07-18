@@ -4,7 +4,7 @@ const redisClient = require("../../../config/redis");
 const {
   generateAccessToken,
   generateRefreshToken,
-} = require("../../utils/generateToken");
+} = require("../utils/generateToken");
 const ApiError = require("../../../utils/errorResponse");
 
 const refreshAccessToken = async (oldRefreshToken) => {

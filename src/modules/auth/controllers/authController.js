@@ -1,5 +1,5 @@
 const authService = require("../services/index");
-const ApiError = require("../utils/errorResponse");
+const ApiError = require("../../../utils/errorResponse");
 
 const register = async (req, res, next) => {
   try {

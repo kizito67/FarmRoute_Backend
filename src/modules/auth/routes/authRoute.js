@@ -21,7 +21,11 @@ router.post("/verify-otp", validateVerifyForgotOtp, authController.verifyForgotP
 router.post("/reset-password", validateResetPassword, authController.resetPassword);
 router.post("/logout", authController.logout);
 
-// -- Protected: needs a valid access token, since it acts on the logged-in user's own sessions --
-router.post("/logout-all", authMiddleware, authController.logoutAll);
+// Protected: POST is the standard method. GET is supported temporarily for
+// the existing Postman collection; both require a current access token.
+router
+  .route("/logout-all")
+  .post(authMiddleware, authController.logoutAll)
+  .get(authMiddleware, authController.logoutAll);
 
 module.exports = router;
