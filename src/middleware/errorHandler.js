@@ -1,4 +1,4 @@
-const ApiError = require("../utils/ApiError");
+const ApiError = require("../utils/errorResponse");
 
 function errorHandler(err, req, res, next) {
   if (err instanceof ApiError) {
